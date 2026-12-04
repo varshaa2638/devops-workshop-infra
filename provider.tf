@@ -18,6 +18,7 @@ terraform {
 }
 
 provider "aws" {
-  region  = var.aws_region
-  profile = "dev-terraform"
+  region              = var.aws_region
+  profile             = "dev-terraform"
+ 
 }
