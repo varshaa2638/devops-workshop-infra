@@ -8,3 +8,11 @@ tfplan
 *.key
 *.pem
 /jenkins_key
+
+# Terraform secrets and local files
+jenkins_key
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+.terraform/
